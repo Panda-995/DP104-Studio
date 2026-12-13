@@ -2,6 +2,18 @@
 
 给 TICKTYPE EVO 104（DP104）做的 Windows 本地控制台。把 GIF 导入编辑器之前，先想想 8 行、24 列的屏幕能看清什么：一双眨眼的猫眼往往比一整只猫更合适。你可以逐帧改像素、调灯光、查看按键热力图，不用刷写官方固件。
 
+## 界面实拍
+
+**点阵工坊：8×24 像素动画编辑器**
+
+![DP104 Studio 的 8×24 像素动画编辑器](docs/screenshots/animation-editor.png)
+
+**今日总览：打字统计与按键热力图**
+
+![DP104 Studio 的打字统计与按键热力图](docs/screenshots/typing-dashboard.png)
+
+两张图均来自[原实测文章](https://post.smzdm.com/p/al3lw200/)，界面以当前版本为准。
+
 ## 从源码启动
 
 1. 安装 Python 3.11 或更高版本，确保命令行能找到 `py` 或 `python`。下载并解压整个仓库，不能只下载启动脚本。
